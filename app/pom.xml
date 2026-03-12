@@ -73,11 +73,7 @@
 		</dependency>
 
 		<!-- OpenTelemetry API (version from imported opentelemetry-bom) -->
-		<dependency>
-			<groupId>io.opentelemetry</groupId>
-			<artifactId>opentelemetry-api</artifactId>
-		</dependency>
-
+		
 		<!-- PostgreSQL driver (managed by Spring Boot BOM) -->
 		<dependency>
 			<groupId>org.postgresql</groupId>
